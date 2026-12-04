@@ -43,6 +43,11 @@
       </div>
     </div>
   </nav>
+<div class="moved-banner" role="status" style="margin-top:72px;background:#f59e0b;color:#0f172a;text-align:center;padding:12px 24px;font-size:0.95rem;font-weight:500;">
+  UnlockMxPro ahora opera como <strong>MA MSP</strong>. Este dominio ya no está activo.
+  Visítanos en <a href="https://mamsp.it.com/" style="color:#0f172a;font-weight:800;">mamsp.it.com</a>.
+</div>
+
 
   <!-- Hero Section -->
   <section class="hero text-white text-center d-flex align-items-center" style="background: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)), url('https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&q=80&w=2070') center/cover no-repeat; min-height: 70vh; padding-top: 100px;">
